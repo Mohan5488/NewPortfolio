@@ -1,0 +1,29 @@
+footer{
+    color: #F2F3F4;
+}
+footer .icons a i{
+    color: #F2F3F4;
+    margin-right: 20px;
+    margin-left: 20px;
+    transition: all ease 0.3s;
+}
+
+footer .icons a i:hover{
+    color: #854CE6;
+    margin-right: 20px;
+}
+
+footer .icons{
+    margin-bottom: 10px;
+}
+footer .copy{
+    margin-bottom: 20px;
+}
+@media(max-width:768px){
+    footer .icons a i{
+        margin-bottom: 10px;
+    }
+    footer .copy{
+        text-align: center;
+    }
+}
